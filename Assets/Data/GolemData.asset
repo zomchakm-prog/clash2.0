@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 49740be803f61ec449866b975cc224e1, type: 3}
+  m_Name: GolemData
+  m_EditorClassIdentifier: Assembly-CSharp::UnitData
+  displayName: Unit
+  prefab: {fileID: 6307138735511558351, guid: c634fb105ebc8ce4f97d491e47efd1a7, type: 3}
+  maxHp: 900
+  damage: 90
+  attackInterval: 1
+  moveSpeed: 0.7
+  attackRange: 0.4
+  detectionRange: 3.5
+  isFlying: 0
+  count: 1
+  attackMask: 4
+  projectilePrefab: {fileID: 0}
+  projectileSpeed: 9
+  attackSound: {fileID: 0}
+  deathEffect: {fileID: 0}
